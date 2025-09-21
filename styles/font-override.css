@@ -1,0 +1,4 @@
+/* Força a fonte Montserrat em toda a UI */
+body, button, input, textarea {
+  font-family: 'Montserrat', sans-serif;
+}

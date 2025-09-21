@@ -1,0 +1,89 @@
+/*
+ * Arquivo: src/styles/casa-header.css
+ * Responsável pelos estilos do header
+*/
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Estado padrão (transparente no topo) */
+.header.scrolled {
+  background-color: #ffffff; /* Fundo branco ao rolar */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centraliza o conteúdo horizontalmente */
+  padding: 1.5rem 2rem;
+  gap: 2rem; /* Espaço entre os itens */
+}
+
+/* Adicionamos as classes de links para o header que rola */
+.header.scrolled .nav a {
+  color: var(--color-text-dark); /* Cor do texto escuro no header branco */
+}
+
+/* Estilos para o menu de navegação */
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  color: #fff; /* Cor do texto branco no header transparente */
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.nav a:hover {
+  color: var(--color-accent); /* A cor de destaque no hover */
+}
+
+/* Estilos para o botão WhatsApp */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-pill {
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  background-color: white;
+  color: var(--color-primary-dark);
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-pill:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para mobile (menu hamburger) */
+.burger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .header-inner {
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .nav, .actions {
+    display: none;
+  }
+  .burger {
+    display: block;
+    cursor: pointer;
+  }
+}

@@ -1,0 +1,145 @@
+/* Globais */
+body {
+  font-family: 'Montserrat', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  --color-primary-dark: #2b40cb;
+  --color-accent: #f2c332;
+  --color-cyan: #0cb6de;
+  --color-white: #ffffff;
+  --color-text-dark: #0b1233;
+  --color-light-gray: #f9f9f9;
+}
+
+/* Base */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== Header ===== */
+.header-cd {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: all 0.3s ease-in-out;
+}
+
+.header-cd.at-top .header-inner {
+  background-color: transparent;
+}
+
+.header-cd.is-scrolled .header-inner {
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.nav-cd {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-link {
+  color: var(--color-white);
+  font-weight: 600;
+  transition: color 0.3s ease-in-out;
+}
+
+.header-cd.is-scrolled .nav-link {
+  color: var(--color-text-dark);
+}
+
+.nav-cta-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.nav-cta {
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease-in-out;
+}
+
+.header-cd.is-scrolled .nav-cta {
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+/* ===== Hero ===== */
+.hero-cd {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.bg-hero-gradient {
+  background: linear-gradient(109.6deg, #6D3DF5 7.2%, #5A49F7 38%, #3C60F2 67%, #07A7FF 100%);
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--color-white);
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  max-width: 48rem;
+  margin-bottom: 2rem;
+  color: var(--color-white);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.hero-cta-main,
+.hero-cta-secondary {
+  padding: 0.75rem 1.5rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-cta-main {
+  background-color: var(--color-accent);
+  color: var(--color-text-dark);
+}
+
+.hero-cta-secondary {
+  background-color: transparent;
+  border: 2px solid var(--color-white);
+  color: var(--color-white);
+}
+
+.hero-cta-secondary:hover {
+  background-color: var(--color-white);
+  color: var(--color-text-dark);
+}

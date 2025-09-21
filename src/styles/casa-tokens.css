@@ -1,0 +1,17 @@
+/* Casa Digit(t)al - Tokens */
+:root {
+  /* Cores */
+  --color-primary-dark: #2b40cb;
+  --color-accent: #f2c332;
+  --color-cyan: #0cb6de;
+  --color-white: #ffffff;
+  --color-text-dark: #0b1233;
+  --color-light-gray: #f9f9f9;
+
+  /* Espaçamentos */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 6rem;
+}

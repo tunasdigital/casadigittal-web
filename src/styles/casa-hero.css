@@ -1,0 +1,122 @@
+/* 1. CRIE este arquivo se ele não existir, ou APAGUE TUDO que há nele.
+/* 2. COLE este código completo no lugar. */
+
+/* O container principal do Hero */
+.casa-hero {
+  /* Define a altura para ocupar a tela inteira */
+  min-height: 100vh; 
+  width: 100%;
+
+  /* A MÁGICA DA CENTRALIZAÇÃO */
+  display: flex;
+  align-items: center;      /* Alinha na vertical (meio) */
+  justify-content: center;  /* Alinha na horizontal (centro) */
+}
+
+/* O "pacote" de conteúdo dentro do Hero */
+.hero-content {
+  text-align: center; /* Alinha todo o texto e elementos internos ao centro */
+  max-width: 1000px;   /* Evita que o texto fique muito largo em telas grandes */
+  padding: 0 24px;    /* Adiciona um respiro nas laterais para telas de celular */
+  color: rgb(255, 255, 255);       /* Define a cor do texto padrão como branco */
+}
+
+
+/* Estilo para o Título Principal (H1) */
+.casa-hero h1 {
+  color: white; /* <-- AQUI ESTÁ A COR! */
+  text-align: center; /* Alinha todo o texto e elementos internos ao centro */
+  font-size: 3.2rem;   
+  font-weight: 700;    
+  line-height: 1.2;    
+  margin-bottom: 1rem; 
+}
+
+
+/* Estilo para o Título Principal (H1) */
+.hero-content h1 {
+  font-size: 3.2rem;   /* Tamanho da fonte. Ajuste se achar necessário. */
+  font-weight: 900;    /* Fonte bem marcada, em negrito */
+  line-height: 1.2;    /* Espaçamento entre as linhas do título */
+  margin-bottom: 1rem; /* Margem na parte de baixo para separar do parágrafo */
+}
+
+/* Estilo para o parágrafo */
+.hero-content p {
+  font-size: 1.125rem; /* Tamanho da fonte um pouco maior que o padrão */
+  color: rgba(255, 255, 255, 0.85); /* Branco com uma leve transparência para dar contraste */
+  max-width: 650px; /* Faz o parágrafo ser um pouco mais estreito que o título */
+  margin: 0 auto 2.5rem auto; /* Centraliza o parágrafo e dá uma margem grande abaixo */
+}
+
+/* Container que agrupa os botões */
+.hero-buttons {
+  display: flex;
+  justify-content: center; /* Centraliza os botões no container */
+  align-items: center;
+  flex-wrap: wrap;       /* Permite que os botões quebrem a linha em telas pequenas */
+  gap: 1rem;             /* Cria um espaço de 16px entre os botões */
+}
+
+/* ======================================= */
+/* ====== ESTILOS DOS BOTÕES (FINAL) ===== */
+/* ======================================= */
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+/* --- 1. ESTILO BASE (PARA TODOS OS BOTÕES) --- */
+.btn {
+  padding: 14px 28px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+
+  /* Transição suave para o hover */
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* O efeito de "deslocar" que você gostou */
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 14px rgba(0, 0, 0, 0.18);
+}
+
+/* --- 2. BOTÃO PRIMÁRIO (DESTAQUE/AMARELO) --- */
+.btn-primary {
+  background-color: var(--color-accent); /* Fundo Amarelo */
+  color: var(--color-text-dark);         /* Texto Escuro (ótimo contraste) */
+  border: 1px solid var(--color-accent); /* Borda fina amarela */
+}
+
+/* Hover do Primário: Glow Amarelo ("Holo") */
+.btn-primary:hover {
+  box-shadow:
+    0 7px 14px rgba(0, 0, 0, 0.18),
+    0 0 15px rgba(255, 255, 255, 0.6); /* Adiciona um brilho amarelo */
+}
+
+/* --- 3. BOTÃO SECUNDÁRIO (BRANCO/ELEGANTE) --- */
+.btn-secondary {
+  background-color: rgb(114, 82, 255);                   /* Fundo Branco */
+  color: var(--color-primary-dark);          /* Texto Azul Escuro */
+  border: 1px solid rgb(255, 255, 255);                   /* Borda fina branca */
+}
+
+/* Hover do Secundário: Inverte as cores (Fica transparente com borda branca) */
+.btn-secondary:hover {
+    background-color: transparent;
+    color: rgb(234, 188, 51);
+    border-color: white;
+    /* Mantém o 'transform' e 'box-shadow' do .btn:hover */
+}

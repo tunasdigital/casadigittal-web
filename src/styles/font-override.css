@@ -1,0 +1,3 @@
+html, body, button, input, select, textarea {
+  font-family: var(--font-montserrat), Montserrat, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}

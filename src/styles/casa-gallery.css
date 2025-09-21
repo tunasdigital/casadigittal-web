@@ -1,0 +1,28 @@
+/*
+* Arquivo: src/styles/casa-gallery.css
+* Responsável pelos estilos da galeria de imagens
+*/
+
+.gallery-section {
+  padding: 4rem 2rem;
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* Garante que as imagens quebrem a linha no mobile */
+}
+
+.gallery-image {
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .gallery-image {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
